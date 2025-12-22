@@ -10,7 +10,6 @@ A Streamlit web app is provided for users to upload MRI images and get predictio
 
  -------------------------------------------
 Features
-
 Train a deep learning model on brain MRI images.
 
 Data augmentation for better generalization.
