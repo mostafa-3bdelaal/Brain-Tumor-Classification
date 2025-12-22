@@ -9,7 +9,8 @@ A Streamlit web app is provided for users to upload MRI images and get predictio
 
 
  -------------------------------------------
-Features:
+Features
+
 Train a deep learning model on brain MRI images.
 
 Data augmentation for better generalization.
@@ -25,3 +26,5 @@ User-friendly Streamlit interface to upload images and get predictions.
 link datasets: **https://www.kaggle.com/datasets/ardnas123/brain-tumor-dataset**
 
 streamlit cloud: **https://mostafa-3bdelaal--brain-tumor-classification.streamlit.app**
+
+run code:  python -m streamlit run "path file.py"
