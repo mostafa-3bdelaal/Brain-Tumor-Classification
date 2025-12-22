@@ -22,3 +22,5 @@ User-friendly Streamlit interface to upload images and get predictions.
 
 
 link datasets: **https://www.kaggle.com/datasets/ardnas123/brain-tumor-dataset**
+
+streamlit cloud: **https://mostafa-3bdelaal--brain-tumor-classification.streamlit.app**
