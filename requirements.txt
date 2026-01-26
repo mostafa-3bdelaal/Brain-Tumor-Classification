@@ -1,9 +1,8 @@
-numpy>=1.27
+streamlit
+tensorflow
+numpy
 pandas
 matplotlib
 seaborn
-Pillow
-tensorflow>=2.21
+pillow
 scikit-learn
-streamlit
-protobuf>=5.28.0
