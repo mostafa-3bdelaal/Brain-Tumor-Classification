@@ -6,3 +6,5 @@ Pillow
 tensorflow==2.20.0
 scikit-learn
 streamlit
+python-3.11.6
+
